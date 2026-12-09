@@ -1,0 +1,71 @@
+{
+  "_note": "포켓메모는 가상 서비스입니다. 커뮤니티 4곳은 실제로 있으며, 규칙과 최근 활동은 2026-12-09에 출처 페이지를 직접 열어 확인했습니다. 열지 못한 곳은 '확인 못 함'입니다. 마지막 후보는 중복 제거를 보여 주려고 넣었습니다.",
+  "checked_at": "2026-12-09",
+  "service": {
+    "name": {
+      "ko": "포켓메모",
+      "en": "PocketMemo"
+    },
+    "url": "https://pocketmemo.example",
+    "one_liner": {
+      "ko": "말로 남긴 회의 메모를 받아 할 일과 결정 사항으로 요약해 주는 작은 도구입니다",
+      "en": "A small tool that turns spoken meeting notes into a list of decisions and to-dos"
+    },
+    "audience": "1인 창업가와 소규모 팀의 기획자"
+  },
+  "candidates": [
+    {
+      "name": "GeekNews Show",
+      "type": "board",
+      "lang": "ko",
+      "channel": "https://news.hada.io/show",
+      "self_promo_rule": "직접 만들어 다른 사람이 실제로 써 볼 수 있는 작업물만 등록. 가입·사전 예약 페이지, 소개만 있는 페이지는 불가. 등록자는 제작에 참여했고 질문에 답할 수 있어야 함",
+      "self_promo_rule_source": "https://news.hada.io/blog/show",
+      "last_activity": "2026-12-09 기준 Show 목록에 3시간 전 등록 글 있음",
+      "last_activity_source": "https://news.hada.io/show",
+      "hook": "회의가 끝난 뒤 정리에 드는 시간을 줄이는 데만 집중했습니다"
+    },
+    {
+      "name": "디스콰이엇",
+      "type": "community",
+      "lang": "ko",
+      "channel": "https://disquiet.io/",
+      "self_promo_rule": "이용약관상 회사의 사전 동의 없는 영업·광고 활동 금지, 도배·광고·스팸성 게시물은 조치 대상. 프로젝트 공유 자체는 서비스 소개 문구에 있음",
+      "self_promo_rule_source": "https://disquiet.io/terms",
+      "last_activity": "확인 못 함",
+      "last_activity_source": "확인 못 함",
+      "hook": "1인 메이커가 많이 모이는 곳이라, 글을 올리기 전에 운영진께 먼저 여쭙는 게 맞다고 생각했습니다"
+    },
+    {
+      "name": "Show HN",
+      "type": "board",
+      "lang": "en",
+      "channel": "https://news.ycombinator.com/show",
+      "self_promo_rule": "Only things you made that people can try. No sign-up pages, landing pages or newsletters. Must be non-trivial, and you must be around to discuss it. Title starts with 'Show HN'",
+      "self_promo_rule_source": "https://news.ycombinator.com/showhn.html",
+      "last_activity": "Latest Show HN story 2026-12-08T19:52Z (HN Algolia API)",
+      "last_activity_source": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=1",
+      "hook": "It does one thing: pull decisions and to-dos out of a voice memo right after a call"
+    },
+    {
+      "name": "r/SideProject",
+      "type": "community",
+      "lang": "en",
+      "channel": "https://www.reddit.com/r/SideProject/",
+      "self_promo_rule": "확인 못 함",
+      "self_promo_rule_source": "확인 못 함",
+      "last_activity": "확인 못 함",
+      "last_activity_source": "확인 못 함",
+      "hook": ""
+    },
+    {
+      "name": "디스콰이엇 (중복 예시)",
+      "type": "community",
+      "lang": "ko",
+      "channel": "https://www.disquiet.io",
+      "self_promo_rule": "확인 못 함",
+      "last_activity": "확인 못 함",
+      "hook": ""
+    }
+  ]
+}

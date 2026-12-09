@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+outreach_history.jsonl
+drafts*.md
+*.local.json
+.DS_Store

@@ -4,8 +4,8 @@ permissions:
   contents: read
 jobs:
   test:
-    # Python 3.8 is not built for the newest Ubuntu runner image.
-    runs-on: ${{ matrix.python-version == '3.8' && 'ubuntu-22.04' || 'ubuntu-latest' }}
+    # Python 3.8 and 3.9 are not built for the newest Ubuntu runner image.
+    runs-on: ${{ contains(fromJSON('["3.8", "3.9"]'), matrix.python-version) && 'ubuntu-22.04' || 'ubuntu-latest' }}
     strategy:
       fail-fast: false
       matrix:
